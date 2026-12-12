@@ -13,19 +13,23 @@ html, body { font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-
 body, body:not(#x) { padding: 3px; overflow: hidden; }   /* 3px: room for the focus border */
 a { color: #E8C468; }
 
-/* Layout: two columns like the site's form, full-width rows for the rest */
+/* Layout: two columns like the site's form, full-width rows for the rest.
+   The fields stay in e-chalupy's HTML order (no `order`, no grid placement): Tab moves in HTML order,
+   and we can't change that order or add tabindex inside their iframe. So on screen:
+   [Email]   [Jméno]
+   [Telefon] [Termín]
+   [Dospělí] [Děti]
+   [Ubytování      ]
+   [Zpráva         ] */
 .form { max-width: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 22px 24px; align-items: start; }
 .form > * { grid-column: 1 / -1; }
 .form-row, .form-row:not(#x) { display: flex; flex-direction: column; gap: 6px; margin: 0; min-width: 0; }
-.form > .form-row:has(#jmeno) { order: 1; grid-column: auto; }
-.form > .form-row:has(#email) { order: 2; grid-column: auto; }
-.form > .form-row:has(#telefon) { order: 3; grid-column: auto; }
-.form > .form-row:has(#id_jednotky) { order: 4; grid-column: auto; }
-.form > .form-row:has(#osob) { order: 5; }   /* adults + children, full width, before the dates */
-.form > .form-row:has(#termin) { order: 6; }
+.form > .form-row:has(#email),
+.form > .form-row:has(#jmeno),
+.form > .form-row:has(#telefon),
+.form > .form-row:has(#termin) { grid-column: auto; }
 .form > .form-title { display: none; }       /* "Pro urychlení odpovědi…" */
-.form > #vzkaz-row { order: 7; }
-.form > .form-bottom { order: 8; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.form > .form-bottom { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
 
 .form-label, .form-label b { width: auto; margin: 0; font-size: 14px; font-weight: 500; color: #C9D8CB; }
 .form-right { width: 100%; }
@@ -38,7 +42,7 @@ a { color: #E8C468; }
   width: 100%; min-height: 48px; padding: 0 16px; border-radius: 14px; border: 1.5px solid #4A7058;
   background: #1F3828; color: #F1F5EE; color-scheme: dark; font: inherit; font-size: 16px; transition: border-color .25s;
 }
-textarea.form-control { padding: 12px 16px; min-height: 120px; height: 140px; resize: vertical; line-height: 1.5; }
+textarea.form-control, textarea.form-control:not(#x) { padding: 12px 16px; min-height: 120px; height: 140px; resize: vertical; line-height: 1.5; }
 .form-control:hover { border-color: #6E9A7D; }
 .form-control:focus { border-color: #E8C468; outline: none; }
 .form-control::placeholder { color: #A3B8A7; }
