@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chata Zlatěnka – Zlatý Potok, Dolní Morava">
 <meta property="og:description" content="Dvojchata uprostřed přírody, u potůčku na okraji lesa. Pro rodiny, přátele i větší skupiny, v létě i v zimě.">
-<meta property="og:image" content="images/foto/81.jpg">
+<meta property="og:image" content="images/foto/chata-leto-hriste.jpg">
 <meta property="og:locale" content="cs_CZ">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,6 +56,7 @@
 <a class="logo" href="#top">Chata <span class="accent">Zlatěnka</span></a>
 <div class="nav-links">
 <a class="nav-link" href="#o-chate">O chatě</a>
+<a class="nav-link" href="#ubytovani">Ubytování</a>
 <a class="nav-link" href="#galerie">Galerie</a>
 <a class="nav-link" href="#cenik">Ceník</a>
 <a class="nav-link" href="#dostupnost">Dostupnost</a>
@@ -78,6 +79,7 @@
 </nav>
 <div class="nav-panel" id="nav-panel" hidden>
 <a class="panel-link" href="#o-chate">O chatě<span aria-hidden="true">→</span></a>
+<a class="panel-link" href="#ubytovani">Ubytování<span aria-hidden="true">→</span></a>
 <a class="panel-link" href="#galerie">Galerie<span aria-hidden="true">→</span></a>
 <a class="panel-link" href="#cenik">Ceník<span aria-hidden="true">→</span></a>
 <a class="panel-link" href="#dostupnost">Dostupnost<span aria-hidden="true">→</span></a>
@@ -95,6 +97,7 @@
 
 <!-- HERO -->
 <section id="top" class="hero">
+<div class="hero__photo" aria-hidden="true"><img src="images/foto/chata-zima-1.jpg" alt="" width="1280" height="960" fetchpriority="high"></div>
 <svg class="hero__trees" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <use href="#trees-back" x="0" y="0" width="1440" height="320" fill="#244034"></use>
 <use href="#trees-front" x="0" y="0" width="1440" height="320" fill="#142620"></use>
@@ -129,10 +132,72 @@
 <li><strong>Wi-Fi zdarma</strong><span>celoročně</span></li>
 </ul>
 </div>
-<div class="about__media reveal">
-<div class="about__arch"><img src="images/foto/sm/81.jpg" alt="Chata Zlatěnka se zahradou a dětským hřištěm v létě" width="800" height="600" loading="lazy"></div>
-<div class="about__square"><img src="images/foto/sm/37.jpg" alt="Obývací pokoj s krbovými kamny" width="800" height="532" loading="lazy"></div>
+<button type="button" class="about__photo reveal" data-open-photo="chata-leto-hriste"><img src="images/foto/chata-leto-hriste.jpg" alt="Chata Zlatěnka se zahradou a dětským hřištěm v létě" width="1280" height="960" loading="lazy"></button>
+</section>
+
+<!-- UBYTOVÁNÍ: vchod A, vchod B, celá chata -->
+<section id="ubytovani" class="stay pad-x">
+<div class="stay__head">
+<h2 class="h2 h2--sm">Vyberte si <span class="accent">ubytování</span></h2>
+<p class="muted">Jeden vchod pro menší skupinu, nebo celá chata pro společnou dovolenou. Každý vchod je samostatná polovina chaty se vším, co k pobytu potřebujete.</p>
 </div>
+<div class="stay__grid">
+<article class="unit reveal">
+<p class="unit__cap">až 10 osob</p>
+<h3 class="unit__title">Vchod A</h3>
+<p class="unit__desc">Samostatná polovina chaty s vlastním vchodem.</p>
+<ul class="unit__list">
+<li>10 lůžek ve 2 ložnicích</li>
+<li>Dětská postýlka</li>
+<li>2 koupelny se sprchovým koutem</li>
+<li>2 samostatné toalety</li>
+<li>Obývací pokoj s jídelním stolem</li>
+<li>Vybavená kuchyň</li>
+<li>Krb a vlastní topení</li>
+<li>Balkon, TV se satelitem</li>
+</ul>
+<div class="unit__actions">
+<button type="button" class="btn btn-gold" data-open-set="A">Fotky vchodu A <span aria-hidden="true">→</span></button>
+<a class="link-btn" href="#dostupnost" data-show-unit="A">Volné termíny</a>
+</div>
+</article>
+<article class="unit reveal">
+<p class="unit__cap">až 10 osob</p>
+<h3 class="unit__title">Vchod B</h3>
+<p class="unit__desc">Druhá samostatná polovina chaty s vlastním vchodem.</p>
+<ul class="unit__list">
+<li>10 lůžek ve 2 ložnicích</li>
+<li>Dětská postýlka</li>
+<li>2 koupelny se sprchovým koutem</li>
+<li>2 samostatné toalety</li>
+<li>Obývací pokoj s jídelním stolem</li>
+<li>Vybavená kuchyň</li>
+<li>Krb a vlastní topení</li>
+<li>Balkon, TV se satelitem</li>
+</ul>
+<div class="unit__actions">
+<button type="button" class="btn btn-gold" data-open-set="B">Fotky vchodu B <span aria-hidden="true">→</span></button>
+<a class="link-btn" href="#dostupnost" data-show-unit="B">Volné termíny</a>
+</div>
+</article>
+<article class="unit unit--whole reveal">
+<p class="unit__cap">až 20 osob</p>
+<h3 class="unit__title">Celá chata</h3>
+<p class="unit__desc">Oba vchody pro jednu skupinu.</p>
+<ul class="unit__list">
+<li>20 lůžek ve 4 ložnicích</li>
+<li>4 koupelny a 4 toalety</li>
+<li>2 obývací pokoje a 2 kuchyně</li>
+<li>Oba vchody A i B</li>
+</ul>
+<p class="unit__note">Celá chata není třetí samostatný objekt – jde o společný pronájem obou polovin A a B, každé s vlastním vchodem.</p>
+<div class="unit__actions">
+<button type="button" class="btn btn-gold" data-open-photo="0">Všechny fotky <span aria-hidden="true">→</span></button>
+<a class="link-btn" href="#dostupnost" data-show-unit="all">Volné termíny</a>
+</div>
+</article>
+</div>
+<p class="stay__shared"><strong>Společné pro oba vchody:</strong> zahrada s bazénem (v létě), ohniště a gril, dětské hřiště s trampolínou, parkování u chaty a Wi-Fi.</p>
 </section>
 
 <!-- GALERIE (overlaps into pricing) -->
@@ -141,16 +206,16 @@
 <h2 class="h2 h2--sm">Nahlédněte <span class="accent">dovnitř</span></h2>
 <div class="section-head__aside">
 <span class="muted">Léto u bazénu, zima u krbu</span>
-<button type="button" class="link-btn" data-open-photo="0">Všechny fotky (<span data-photo-count>29</span>) <span aria-hidden="true">→</span></button>
+<button type="button" class="link-btn" data-open-photo="0">Všechny fotky (<span data-photo-count>33</span>) <span aria-hidden="true">→</span></button>
 </div>
 </div>
 <div class="gallery__grid reveal">
-<button type="button" class="tile tile--tall" data-open-photo="31"><img src="images/foto/sm/31.jpg" alt="Chata v létě" width="800" height="532" loading="lazy"></button>
-<button type="button" class="tile" data-open-photo="41"><img src="images/foto/sm/41.jpg" alt="Obývací pokoj s jídelním stolem" width="800" height="450" loading="lazy"></button>
-<button type="button" class="tile" data-open-photo="12"><img src="images/foto/sm/12.jpg" alt="Podkrovní ložnice" width="800" height="600" loading="lazy"></button>
-<button type="button" class="tile tile--tall" data-open-photo="46"><img src="images/foto/sm/46.jpg" alt="Zahrada s bazénem a dětským hřištěm" width="800" height="450" loading="lazy"></button>
-<button type="button" class="tile" data-open-photo="39"><img src="images/foto/sm/39.jpg" alt="Kuchyň" width="800" height="532" loading="lazy"></button>
-<button type="button" class="tile" data-open-photo="29"><img src="images/foto/sm/29.jpg" alt="Chata v zimě" width="400" height="300" loading="lazy"></button>
+<button type="button" class="tile tile--tall" data-open-photo="a-obyvak-3"><img src="images/foto/sm/a-obyvak-3.jpg" alt="Obývací pokoj se schodištěm" width="800" height="1067" loading="lazy"></button>
+<button type="button" class="tile" data-open-photo="chata-leto-bazen"><img src="images/foto/sm/chata-leto-bazen.jpg" alt="Chata se zahradou a bazénem" width="800" height="600" loading="lazy"></button>
+<button type="button" class="tile" data-open-photo="b-loznice-2a"><img src="images/foto/sm/b-loznice-2a.jpg" alt="Ložnice s dětskou postýlkou" width="800" height="600" loading="lazy"></button>
+<button type="button" class="tile tile--tall" data-open-photo="b-obyvak"><img src="images/foto/sm/b-obyvak.jpg" alt="Obývací pokoj s jídelním stolem" width="800" height="1067" loading="lazy"></button>
+<button type="button" class="tile" data-open-photo="hriste-2"><img src="images/foto/sm/hriste-2.jpg" alt="Dětské hřiště a bazén" width="800" height="600" loading="lazy"></button>
+<button type="button" class="tile" data-open-photo="chata-zima-2"><img src="images/foto/sm/chata-zima-2.jpg" alt="Chata v zimě" width="800" height="600" loading="lazy"></button>
 </div>
 </section>
 
@@ -218,10 +283,12 @@
 </div>
 </div>
 <div class="legend">
-<span><span class="swatch swatch--sel"></span>Vybraný termín</span>
 <span><span class="swatch swatch--free"></span>Volno</span>
-<span><span class="swatch swatch--partial"></span><span id="legend-partial">Den příjezdu či odjezdu, nebo volná jen jedna polovina</span></span>
-<span><span class="legend__booked">12</span>Obsazeno</span>
+<span><span class="swatch swatch--booked"></span>Obsazeno</span>
+<span><span class="swatch swatch--arrival"></span>Začátek rezervace (obsazeno od odpoledne)</span>
+<span><span class="swatch swatch--departure"></span>Konec rezervace (volno od odpoledne)</span>
+<span id="legend-half"><span class="swatch swatch--half"></span>Volná jen jedna polovina</span>
+<span><span class="swatch swatch--sel"></span>Vybraný termín</span>
 <span><span class="swatch swatch--today"></span>Dnes</span>
 </div>
 <p class="avail__updated" id="cal-updated" hidden></p>
@@ -232,7 +299,7 @@
 <div class="around__text">
 <h2 class="h2">A co <span class="accent">venku?</span></h2>
 <p class="muted around__lead">Čistý horský vzduch, lesní ticho a ptačí zpěv. A když se vám zachce pohybu, je ho tu dost na celý týden.</p>
-<div class="around__img"><img src="images/foto/sm/59.jpg" alt="Ohniště s posezením na zahradě chaty" width="800" height="600" loading="lazy"></div>
+<div class="around__img"><img src="images/foto/sm/ohniste.jpg" alt="Ohniště s posezením na zahradě chaty" width="800" height="600" loading="lazy"></div>
 </div>
 <ol class="numbered reveal">
 <li><span class="numbered__n">01</span><span class="numbered__body"><strong>Dolní Morava</strong><span>Lyžařské středisko a resort pár minut autem. Stezka v oblacích a Sky Bridge 721 – zábava pro celou rodinu po celý rok.</span></span></li>
@@ -276,33 +343,13 @@
 </div>
 <a class="tlink map__link" href="https://maps.google.com/?q=50.08002,16.81554" target="_blank" rel="noopener">Otevřít v Google Mapách →</a>
 </div>
-<form class="form-card reveal" id="inquiry" aria-label="Poptávka pobytu" novalidate data-email="chatazlatenka@email.cz" action="https://api.web3forms.com/submit" method="post">
-<!-- Web3Forms: paste the access key from web3forms.com here. It is safe in a public repo
-     (it can only send to the owner's own address). Empty = form opens the visitor's e-mail app. -->
-<input type="hidden" name="access_key" value="48564484-1cd0-4d98-bdc9-5ae5d7cb5087">
-<input type="hidden" name="subject" value="Poptávka pobytu – Chata Zlatěnka (web)">
-<input type="hidden" name="from_name" value="Web Chata Zlatěnka">
-<!-- Spam trap: humans never see or fill this. -->
-<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="form-row">
-<label>Jméno<input type="text" name="jmeno" placeholder="Jan Novák" autocomplete="name" required></label>
-<label>E-mail<input type="email" name="email" placeholder="jan@email.cz" autocomplete="email" required></label>
+<div class="form-card form-card--ech reveal" id="inquiry">
+<!-- e-chalupy.cz inquiry form (embed code from the e-chalupy client section). js/main.js loads it
+     as an iframe in the page's language; settings such as colours are in ECH_OPTIONS there. -->
+<p class="ech-note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 7.5v.5"></path></svg><span><strong>Poptávka se odesílá přes e-chalupy.cz.</strong> Majitelé chaty ji dostanou hned a ozvou se vám.</span></p>
+<div class="ech-form" id="ech-form"></div>
+<noscript><p class="muted">Formulář potřebuje JavaScript. Napište nám na <a class="tlink" href="mailto:chatazlatenka@email.cz">chatazlatenka@email.cz</a> nebo volejte +420 733 669 199.</p></noscript>
 </div>
-<div class="form-row">
-<label>Telefon<input type="tel" name="telefon" placeholder="+420 777 000 000" autocomplete="tel"></label>
-<label>Počet osob<select name="osoby"><option value="1–5 osob">1–5 osob</option><option value="6–10 osob">6–10 osob</option><option value="11–15 osob">11–15 osob</option><option value="16–20 osob">16–20 osob</option></select></label>
-</div>
-<div class="form-row form-row--one">
-<label>Ubytování<select name="vchod"><option value="Je mi to jedno (1 vchod, max. 10 osob)">Je mi to jedno (1 vchod, max. 10 osob)</option><option value="Vchod A">Vchod A</option><option value="Vchod B">Vchod B</option><option value="Celá chata (oba vchody, max. 20 osob)">Celá chata (oba vchody, max. 20 osob)</option></select></label>
-</div>
-<div class="form-row">
-<label>Příjezd<span class="date-field"><input type="text" class="date-text" data-date-for="prijezd" autocomplete="off" spellcheck="false"><input type="date" class="date-native" name="prijezd" required tabindex="-1" aria-hidden="true"><button type="button" class="date-btn" data-date-pick tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></button></span></label>
-<label>Odjezd<span class="date-field"><input type="text" class="date-text" data-date-for="odjezd" autocomplete="off" spellcheck="false"><input type="date" class="date-native" name="odjezd" required tabindex="-1" aria-hidden="true"><button type="button" class="date-btn" data-date-pick tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></button></span></label>
-</div>
-<label>Zpráva<textarea name="zprava" rows="4" placeholder="Napište nám své přání nebo otázku…"></textarea></label>
-<button type="submit" class="btn btn-dark">Odeslat poptávku</button>
-<p class="form-status" id="form-status" role="status" hidden></p>
-</form>
 </section>
 
 </main>
@@ -317,7 +364,7 @@
 <span class="footer__logo">Chata <span class="accent">Zlatěnka</span></span>
 <span>Zlatý Potok 3 · Malá Morava · Jeseníky</span>
 <nav class="footer__links" aria-label="Odkazy v patičce">
-<a class="flink" href="#o-chate">O chatě</a><a class="flink" href="#galerie">Galerie</a><a class="flink" href="#cenik">Ceník</a><a class="flink" href="#dostupnost">Dostupnost</a><a class="flink" href="#kontakt">Kontakt</a>
+<a class="flink" href="#o-chate">O chatě</a><a class="flink" href="#ubytovani">Ubytování</a><a class="flink" href="#galerie">Galerie</a><a class="flink" href="#cenik">Ceník</a><a class="flink" href="#dostupnost">Dostupnost</a><a class="flink" href="#kontakt">Kontakt</a>
 </nav>
 <span class="footer__copy">© <span id="year">2026</span> Chata Zlatěnka</span>
 </div>

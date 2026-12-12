@@ -15,6 +15,8 @@ Static one-page website for Chata Zlatěnka (Zlatý Potok, Dolní Morava). Plain
 | `images/foto/` | Photos, full size (max 1600 px), used in the lightbox |
 | `images/foto/sm/` | The same photos at 800 px, used on the page |
 
+The photos are the ones from the e-chalupy.cz listing. Files starting with `a-` or `b-` show entrance A or B. The lightbox's photo list, with captions and the entrance of each photo, is `ALL_PHOTOS` in `js/main.js`. The "Fotky vchodu A/B" buttons on the accommodation cards show only that entrance's photos.
+
 ## Languages (CZ, SK, PL, EN)
 
 Czech is written directly in `index.html`. Slovak, Polish and English translations are in `js/i18n.js`:
@@ -28,7 +30,7 @@ Visitors switch languages with the globe button in the menu. The page picks a la
 2. The visitor's last choice.
 3. The browser language. Visitors whose browser isn't set to Czech, Slovak or Polish get English.
 
-Inquiries sent through Web3Forms always reach you in Czech, with the visitor's language in the subject (e.g. `[PL]`).
+The inquiry form is shown in the visitor's language too (e-chalupy translates it).
 
 ## Occupancy calendar (e-chalupy.cz)
 
@@ -41,19 +43,16 @@ Bookings are managed in the e-chalupy.cz client section, as before. Every hour, 
 
 To run the sync locally: `node scripts/sync-obsazenost.mjs` (Node 18+).
 
-## Inquiry form (sending e-mail securely)
+## Inquiry form (e-chalupy.cz)
 
-GitHub Pages can't send e-mail itself, so the form posts to [Web3Forms](https://web3forms.com), a free service (250 e-mails per month) that forwards each inquiry to your mailbox. No password or secret goes into this public repository: the Web3Forms *access key* is designed to be public. It can only send messages to the address you registered, never to anyone else.
+The inquiry form is e-chalupy's own contact form, so inquiries arrive in the e-chalupy client section and by e-mail, the same as inquiries from the listing. It comes from the embed code in the e-chalupy client section (object 5878).
 
-Setup (one time):
-
-1. Go to [web3forms.com](https://web3forms.com), enter `chatazlatenka@email.cz` (or wherever inquiries should go) and confirm the e-mail. You'll receive an access key.
-2. In `index.html`, find `<input type="hidden" name="access_key" value="">` and paste the key into `value`.
-3. Commit and push. Done: the "Reply" button in the received e-mail answers the guest directly.
-
-Spam protection: a hidden honeypot field catches bots. If spam becomes a problem, Web3Forms can also add hCaptcha.
-
-Until a key is filled in, the form falls back to opening the visitor's e-mail app with a pre-filled message.
+- The form is an iframe served by www.e-chalupy.cz. The site's own CSS can't reach into it. Instead e-chalupy links `css/ech-form.css` into the form (its `css` option), which gives it the site's look. That file must be on the public site, so a local preview shows the form without it (e-chalupy's grey default look). Other options (font, colours, button text) are in `ECH_OPTIONS` in `js/main.js`.
+- `js/main.js` builds the iframe itself instead of loading e-chalupy's loader script (`kontakt.js`). That way the form follows the page language and the page accepts messages only from e-chalupy.
+- The form has an *Ubytování* select (Celý objekt / Vchod A / Vchod B), with names from the e-chalupy client section.
+- When a visitor picks dates in the availability calendar, they are written into the form's *Požadovaný termín* field in Czech (e.g. `20. 12. 2026 – 27. 12. 2026`). The entrance shown in the calendar, or the only free one, is preselected in *Ubytování*.
+- The form has its own spam protection (Google reCAPTCHA, `antispam: 'ano'`) and can send the guest a copy (`poslatKopii`).
+- If e-chalupy gives you a new embed code, copy its `id` and `klic` values into `ECH_OPTIONS`.
 
 ## Publishing on GitHub Pages
 
