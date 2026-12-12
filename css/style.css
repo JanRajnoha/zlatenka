@@ -122,6 +122,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 /* dark green veil so the text stays readable and the photo blends into the treeline */
 .hero__photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #1C3228D9 0%, #1C3228A6 38%, #1C3228B3 62%, #1C3228 92%); }
 .hero__trees { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: max(50%, 18vw); } /* >= 16.6vw keeps the tallest treetops in view */
+.hero__trees use { display: none; }   /* TRIAL: hero without the trees, wave kept. Delete this line to bring the trees back. */
 .hero__ring { position: absolute; top: 120px; right: 12%; width: 220px; height: 220px; border-radius: 50%; border: 1px solid #E8C46833; box-shadow: 0 0 0 40px #E8C4680A; }
 .hero__in { position: relative; max-width: 900px; margin: 0 auto; padding: 210px 24px 290px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; }
 .eyebrow { font-size: 14px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--muted-2); }
