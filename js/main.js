@@ -373,7 +373,7 @@
     id: '5878', klic: '5d272ca064B48C9', styl: '1',
     // Our look: css/ech-form.css, linked into the form by e-chalupy. Must be on the public site,
     // so on a local preview the form may show without it (e-chalupy's own grey look).
-    css: new URL('css/ech-form.css?v=1', location.href).href,
+    css: new URL('css/ech-form.css?v=2', location.href).href,
     fontFamily: 'DM Sans', text: 'F1F5EE', barvaTlacitko: '1C3228', barvaFocus: 'E8C468', kulateRohy: '14px',
     antispam: 'ano', poslatKopii: 'ano',
     vyberJednotky: 'ano'       // "Ubytování" select: Celý objekt / Vchod A / Vchod B (label and button text: UI strings)

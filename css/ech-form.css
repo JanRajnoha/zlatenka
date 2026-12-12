@@ -47,10 +47,11 @@ select.form-control {
 select.form-control option { background: #1F3828; color: #F1F5EE; }
 
 /* Adults + children */
-.form-right__inline { display: flex; flex-wrap: nowrap; align-items: center; gap: 10px; }
+.form-right__inline { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; min-width: 0; }
 .form-right__inline * { margin: 0; }
 .form-right__inline > span:not(.form-required) { font-size: 14px; color: #C9D8CB; white-space: nowrap; }
-.form-right__inline .form-control { width: 76px !important; padding: 0 10px; text-align: center; -moz-appearance: textfield; }
+/* the two number fields share what the label leaves, up to 90px each */
+.form-right__inline .form-control { flex: 1 1 0; width: auto !important; min-width: 0; max-width: 90px; padding: 0 8px; text-align: center; -moz-appearance: textfield; }
 .form-right__inline > .form-required { display: none; }   /* "případné upřesnění napište do textu zprávy" */
 
 /* "Send me a copy" checkbox */
