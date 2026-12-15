@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -63,6 +63,29 @@ jobs:
         with:
           path: _site
 
+      # A fresh artifact can take up to a minute to become visible to deploy-pages ("No artifacts named
+      # github-pages"), so retry: https://github.com/actions/deploy-pages/issues/451
+      # "Re-run jobs" does not help (it uploads a second artifact) - start a new run instead.
       - id: deploy
         uses: actions/deploy-pages@v4
         if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+
+      - name: Wait before 2nd deploy attempt
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+
+      - id: deploy2
+        name: Deploy (2nd attempt)
+        uses: actions/deploy-pages@v4
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+
+      - name: Wait before 3rd deploy attempt
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 90
+
+      - id: deploy3
+        name: Deploy (3rd attempt)
+        uses: actions/deploy-pages@v4
+        if: steps.deploy2.outcome == 'failure'
